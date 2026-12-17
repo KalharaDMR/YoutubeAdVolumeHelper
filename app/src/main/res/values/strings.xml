@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AdVolumeHelper</string>
+    <string name="accessibility_service_description">Recognizes visible ad labels and skip controls in YouTube to adjust media volume and tap Skip ad when enabled.</string>
+</resources>
